@@ -5,20 +5,35 @@ A plugin for [RotorHazard](https://github.com/RotorHazard/RotorHazard) that lets
 runs the race: it stages the pilots, sets their channels, starts the race and counts the laps. The
 timer sees the drones cross and says when.
 
-> **Not tried on real receivers yet.** It works with the simulated receivers in RotorHazard 4.5.2
-> and in its development version. Don't rely on it at an event. If you try it on a timer, please
+> **Not tried on real receivers yet.** It works with RotorHazard's simulated receivers. Don't rely on it at an event. If you try it on a timer, please
 > [open an issue](https://github.com/lapstream/lapstream-rotorhazard/issues) and say how it went.
 
 ## What you need
 
-- A RotorHazard timer on version 4.4.0 or later.
-- Lapstream, on a computer on the same network as the timer.
+- A RotorHazard timer on version 4.4.0 or later. On 4.3.1 or earlier the plugin doesn't load.
+- Lapstream, newer than 0.3.0, on a computer on the same network as the timer.
+
+Whole races have been run on the simulated receivers of RotorHazard 4.4.0, 4.5.2 and 4.6.0-beta.1.
 
 ## Installing it
 
-1. Copy the folder `custom_plugins/lapstream` from this repository into the `plugins` folder of your
-   RotorHazard data folder.
-2. Restart the RotorHazard server.
+1. [Download this repository as a zip file](https://github.com/lapstream/lapstream-rotorhazard/archive/refs/heads/master.zip),
+   and leave it zipped.
+2. On RotorHazard's **Settings** page, open **Plugins**, click **Upload**, choose the zip file and
+   click **Import Plugin**.
+3. Open **System**, and click **Restart**. **Lapstream** is then in the list of plugins, marked
+   **Loaded**.
+
+To update it, do the same with a new download. To install it by hand, copy the folder
+`custom_plugins/lapstream` into the `plugins` folder of your RotorHazard data folder (usually
+`~/rh-data`), and restart the RotorHazard server.
+
+## Using it
+
+In Lapstream, open **Timing** and choose **Race control**, then **RotorHazard's receivers**. Type the
+timer's address, as you type it into a browser to open RotorHazard, and click **Save**, then **Start**.
+Lapstream's user guide, under **Guide** in the app, has every step, with the levels and what to check
+if nothing arrives.
 
 ## What it does to your timer
 
