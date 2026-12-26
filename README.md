@@ -40,7 +40,9 @@ Lapstream then says that it can't get crossings from this version, rather than m
 
 ## Working on it
 
-The messages between the plugin and Lapstream are in [`docs/messages.md`](docs/messages.md).
+The messages between the plugin and Lapstream are in [`docs/messages.md`](docs/messages.md). Open
+work on the plugin is in the app's
+[TODO.md](https://github.com/lapstream/lapstream/blob/master/TODO.md), with the rest of Lapstream's.
 
 ```
 python -m unittest discover tests
