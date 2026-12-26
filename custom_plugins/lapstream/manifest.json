@@ -1,0 +1,13 @@
+{
+  "domain": "lapstream",
+  "name": "Lapstream",
+  "description": "Lets Lapstream's race control time races with this timer's receivers.",
+  "author": "Karl Payne and contributors",
+  "author_uri": "https://github.com/lapstream",
+  "documentation_uri": "https://github.com/lapstream/lapstream-rotorhazard",
+  "license": "AGPL-3.0-or-later",
+  "license_uri": "https://www.gnu.org/licenses/agpl-3.0.html",
+  "required_rhapi_version": "1.4",
+  "version": "0.1.0",
+  "dependencies": []
+}
